@@ -2378,3 +2378,91 @@ input[type="search"] {
   border-color: #ffffff;
   color: #ffffff;
 }
+
+/* =========================================================
+   15. VERCEL & MOBILE RESPONSIVE POLISH (FINAL)
+   ========================================================= */
+html,
+body {
+  overflow-x: clip;
+  -webkit-text-size-adjust: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.timetable-scroll {
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+}
+
+@media (max-width: 768px) {
+  .app-container {
+    padding: 12px 12px calc(88px + env(safe-area-inset-bottom));
+    padding-left: max(12px, env(safe-area-inset-left));
+    padding-right: max(12px, env(safe-area-inset-right));
+  }
+
+  .header {
+    padding: 14px 16px;
+    gap: 12px;
+  }
+
+  .header-brand h1 {
+    font-size: clamp(1.2rem, 5vw, 1.5rem);
+  }
+
+  .header-controls {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .view-switcher {
+    flex: 1 1 100%;
+    order: 3;
+  }
+
+  .view-switcher .filter-btn {
+    flex: 1;
+    text-align: center;
+    min-height: 38px;
+  }
+
+  input:not([type="checkbox"]),
+  select,
+  textarea {
+    font-size: 16px;
+    min-height: 40px;
+  }
+
+  .card,
+  .weekly-card {
+    padding: 14px;
+  }
+
+  .task-item {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  .task-item-actions {
+    justify-content: flex-end;
+    border-top: 1px solid var(--border);
+    padding-top: 8px;
+  }
+
+  .focus-launcher {
+    bottom: max(14px, env(safe-area-inset-bottom));
+    left: max(14px, env(safe-area-inset-left));
+  }
+
+  .focus-timer-display {
+    font-size: clamp(2.6rem, 13vw, 4.2rem);
+  }
+}

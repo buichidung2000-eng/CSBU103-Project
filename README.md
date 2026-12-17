@@ -1,4 +1,4 @@
-# Timetable & Task Manager (CSBU103) — v2.3
+# Timetable & Task Manager (CSBU103) — v2.4
 
 Ứng dụng web quản lý thời khóa biểu và công việc cho sinh viên, xây dựng bằng **React 18 + Vite**.
 
@@ -25,3 +25,7 @@ npm run dev
 npm run build
 ```
 Đảm bảo file khởi chạy là **`src/main.jsx`** (viết thường toàn bộ) để tránh lỗi phân biệt chữ hoa/thường trên máy chủ Linux của Vercel.
+
+## Cấu hình Vercel
+- Đã bao gồm `vercel.json` hỗ trợ SPA fallback và cache tài nguyên tĩnh trong `/assets/`.
+- File khởi chạy chuẩn chữ thường: `src/main.jsx`.
